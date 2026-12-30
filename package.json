@@ -1,0 +1,8 @@
+{
+  "name": "printer-control-panel",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local network printer discovery and administration dashboard",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" }
+}
